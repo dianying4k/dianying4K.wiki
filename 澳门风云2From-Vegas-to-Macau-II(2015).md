@@ -13,4 +13,8 @@ IMDb: tt4310772
 剧情介绍
 曾经名贯国际赌坛的赌侠“魔术手”石一坚（周润发 饰），在半年前协助国际刑警摧毁洗钱集团DOA后便销声匿迹，隐退江湖，整日里和他那台操着四川话的机器人傻强插科打诨，倒也逍遥自在。但是好景不长，某天他险些遭到女杀手刺杀。原来宿敌DOA对其恨之入骨，定欲灭之于无形。除此之外， DOA首席会计师小马（张家辉 饰）卷走组织高达150亿美元的黑金，带着女儿初一（王诗龄 饰）逃到泰国。迫不得已，石一坚和担任国际刑警的大弟子阿乐（余文乐 饰）合作，追查DOA的幕后主使，并试图寻找到小马的踪迹。
 
-　　上天入地，子弹横飞，围绕着巨额黑金和DOA的秘密，正邪双方展开了新一轮的较量与厮杀……[澳门风云2From Vegas to Macau II(2015) 下载](https://dianying4k.net/34995/%e6%be%b3%e9%97%a8%e9%a3%8e%e4%ba%912from-vegas-to-macau-ii2015/)![](https://dianying4k.net/data/images/ac/b9c4bdb3f1235e707facd9911add46.jpg)![](https://dianying4k.net/data/images/f7/e2c7da7732135f15c8c9c63f5da66c.jpg)
+　　上天入地，子弹横飞，围绕着巨额黑金和DOA的秘密，正邪双方展开了新一轮的较量与厮杀……
+[澳门风云2From Vegas to Macau II(2015) 下载]
+(https://dianying4k.net/34995/%e6%be%b3%e9%97%a8%e9%a3%8e%e4%ba%912from-vegas-to-macau-ii2015/)![]
+(https://dianying4k.net/data/images/ac/b9c4bdb3f1235e707facd9911add46.jpg)![]
+(https://dianying4k.net/data/images/f7/e2c7da7732135f15c8c9c63f5da66c.jpg)
